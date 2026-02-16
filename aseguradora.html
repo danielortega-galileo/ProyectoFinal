@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aseguradora</title>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</head>
+<body>
+
+    <h1>Bienvenido a la empresa de seguros TK-U </h1>
+
+    <form id="Aplicacion">
+        
+        <p>Ingrese su edad</p>
+        <input type="number" min="0" id="EdadU">
+
+        <p>Estado Civil</p>
+
+        <input type="radio" name="Estado" id="Casado" value="C">
+        <label for="Casado">Casado</label>
+        <input type="radio" name="Estado" id="Soltero" value="S">
+        <label for="Soltero">Soltero</label>
+
+        <!-- <p>Edad del conyuge (Si aplica )</p>
+        <input type="number" id="EdadC"  min="0"> -->
+        <span id="InfoC"></span>
+
+        <p>¿Tiene Hijos?</p>
+        <input type="radio" name="Hijos" id="si" value="s">
+        <label for="si">Si</label>
+        <input type="radio" name="Hijos" id="no" value="n">
+        <label for="no">No</label>
+        <span id="InfoH"></span>
+<!-- 
+        
+        <p>¿Cuantos Hijos tiene?</p>
+        <input type="number" min="1" id="NHijos"> -->
+
+        <input type="submit"  id="calcular">
+
+
+
+    </form>
+
+
+
+    <script src="miscripst.js"></script>
+    
+</body>
+</html>
